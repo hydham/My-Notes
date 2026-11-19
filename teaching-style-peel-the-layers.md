@@ -21,37 +21,8 @@ going down until the mystery became small enough to rebuild himself.
    mechanism to the smallest statement of what it does (for chroot:
    "it changes one pointer"). Let the reader feel that the magic was
    small.
-5. Demonstrate by hand before writing a tool. Reproduce the behaviour
-   with plain commands first, then with a few lines of code, then
-   compare it side by side with the real tool.
-6. Let failure drive the next lesson. Run the next obvious experiment,
-   let it fail, and explain the failure from first principles. Every
-   new concept (dynamic linking, why images contain an OS) should enter
-   because an experiment broke, not because it is next on a list.
-7. Reach a working toy, then list exactly what it lacks. Name each
-   missing piece (isolation, limits, escape routes, speed) and say what
-   it would add, without building all of them.
-8. Return to the original confusion and answer it. Re-ask the questions
-   from step 1 (why is it slow on Mac? what is the overhead?) and show
-   they now reduce to simple answers.
+
 
 ## Rules
 - Admit uncertainty openly. Say "I don't fully understand X" and mark
   it, instead of bluffing.
-- Never accept a term I cannot predict. Before using it, say what
-  problem it solves. Mark skipped jargon with "GAP FILLED".
-- Prefer the smallest example that shows the idea (one program, one
-  folder) before any realistic one.
-- Keep the story honest: show the dead ends and the misleading error
-  messages, and explain why they mislead.
-- End by saying what NOT to use the toy for, and what the real tools
-  add.
-
-## Format
-- Long-form chapters with ASCII diagrams placed right after the
-  sentence that needs them.
-- Real terms only in a callout, after the concept is built.
-- Code only after the concept, always followed by a block-by-block
-  breakdown.
-- Each chapter ends with a no-code recap of the chain of ideas, and the
-  whole piece ends with a gut-check, not a quiz.
