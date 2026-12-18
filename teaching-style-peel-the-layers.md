@@ -8,7 +8,6 @@ going down until the mystery became small enough to rebuild himself.
 ## The core loop
 1. Start from the exact confusion. State what I use daily but do not
    understand, and name the explanations that were unsatisfying
-   ("it's sort of a VM"). The goal is to expose the gap, not hide it.
 2. Find ONE thread to pull. Pick a single concrete word or mechanism
    from a trusted explanation (e.g. "chroot") and make it the whole
    investigation. Do not survey the entire topic.
